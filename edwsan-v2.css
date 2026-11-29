@@ -1,0 +1,58 @@
+/* EDWSAN 2.0 — cargar DESPUÉS de style.css */
+:root{--bg:#101010;--panel:#171717;--panel2:#222;--text:#fff8ed;--muted:#c7b9aa;--line:rgba(255,255,255,.16);--purple:#e31820;--purple2:#ff5656;--shadow:0 25px 65px rgba(227,24,32,.15)}
+body{background:#101010;color:var(--text)}
+.site-header{background:rgba(12,12,12,.94);border-bottom:1px solid rgba(255,255,255,.13)}
+nav a{color:#eee}nav a:hover{color:#ff5a5a}nav a:after{background:#e31820}
+.hero{min-height: min(900px,100svh);grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:3vw;padding:135px max(5vw,24px) 85px;background:radial-gradient(circle at 76% 42%,rgba(255,160,125,.26),transparent 38%),linear-gradient(115deg,#0e0d0e 0%,#1a0d10 43%,#a40d19 100%)}
+.hero-grid{background:linear-gradient(90deg,rgba(0,0,0,.25),transparent 70%);pointer-events:none}
+.hero-copy{max-width:760px}.hero h1{font-size:clamp(58px,7.5vw,124px);line-height:.88;color:#fff7e9;overflow-wrap:normal}.hero h1 span,h2 span{-webkit-text-stroke:1px #fff4e7;color:transparent}
+.hero-text{color:#f0d8d4}.hero-text strong{color:white}.eyebrow{color:#ffd6cc}.eyebrow.purple{color:#e31820}
+.btn-primary{background:#e31820;color:#fff;border-color:#e31820;box-shadow:0 15px 35px rgba(100,0,0,.28)}.btn-primary:hover{box-shadow:0 18px 40px rgba(227,24,32,.36)}.btn-ghost:hover{border-color:#fff}
+.hero-art{height:min(570px,62vw);min-height:390px;perspective:1200px;isolation:isolate}.orb-one{background:radial-gradient(circle,rgba(255,218,182,.5),rgba(227,24,32,.14) 55%,transparent 70%)}.orb-two{border-color:rgba(255,244,231,.23)}
+.shirt-card{width:min(390px,85%);height:min(470px,90%);animation:none!important;transform:rotate(0deg);transform-style:preserve-3d;border:1px solid rgba(255,245,230,.4);background:linear-gradient(150deg,#3b171b,#160d10 58%,#080808);box-shadow:0 40px 100px rgba(0,0,0,.5);transition:transform .16s ease-out,box-shadow .3s ease,border-color .3s ease;will-change:transform}
+.shirt-card:before{border-color:rgba(255,255,255,.25)}.shirt-glow{background:#f73b39;opacity:.55}.shirt-shape{transform:translateZ(55px);background:#0b0b0b;filter:drop-shadow(0 25px 20px rgba(0,0,0,.5))}.shirt-shape:after{border-color:#e31820}.shirt-shape span{color:white}.shirt-label{color:#fff1e8}.floating-tag{border-color:#f5b7a8;background:#240d12;color:white}.scroll-cue span{color:#ff7676}
+.collection-intro{max-width:none;background:#f3e8d0;padding:40px 5vw 65px}.collection-tile{background:#f8f0e0;border:1px solid #d2c3ad}.collection-tile:hover{border-color:#e31820;box-shadow:0 15px 40px rgba(0,0,0,.1)}.collection-tile strong{color:#141414}.collection-tile span,.collection-tile i{color:#8e2429}
+.products{max-width:none;background:#f3e8d0;color:#151515;padding-left:max(5vw,calc((100vw - 1200px)/2));padding-right:max(5vw,calc((100vw - 1200px)/2))}.products .section-label{color:#9e252c}.products h2 span{-webkit-text-stroke:1px #e31820}.products .section-heading p,.collection-heading p{color:#5f554d}.collection-heading{border-color:#cdbfab}.collection-heading em{color:#b41c25}.collection-heading>span{color:#9d252b}
+.product-card{background:#fff9ee;border:1px solid #d7c8b5;box-shadow:0 8px 28px rgba(30,15,10,.05)}.product-card:hover{border-color:#e31820;box-shadow:0 20px 45px rgba(70,20,20,.13)}.product-image{background:#eee1cd}.product-info h3{color:#171717}.product-code{color:#71665a}.product-info>strong{color:#c81922}.product-card:hover h3,.product-wa:hover{color:#c81922}.product-wa{color:#5a4d43;border-color:#d8c9b7}.product-card:after{background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(227,24,32,.12),transparent 35%)}.product-card .product-image:after{background:rgba(10,10,10,.82)}
+.about-stats strong,.stars{color:#ff5858}.manifesto{background:radial-gradient(circle,rgba(227,24,32,.23),transparent 55%),#12090a}.manifesto em{color:#ff6b6b}.contact-box{background:linear-gradient(120deg,#1b1010,#381318);border-color:#703037}.floating-wa{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#25d366;color:white;box-shadow:0 12px 35px rgba(0,0,0,.25);animation:none;font-size:0}.floating-wa svg{width:33px;height:33px;fill:currentColor}.floating-wa:hover{box-shadow:0 12px 40px rgba(37,211,102,.35);transform:translateY(-4px)}
+.music-toggle{border-color:rgba(255,255,255,.4);background:#191919;color:#fff}.music-icon{color:#ff7373}.music-toggle:hover,.music-toggle.is-playing{border-color:#ff7777;box-shadow:0 0 18px rgba(227,24,32,.25)}
+.mouse-glow{background:radial-gradient(circle,rgba(227,24,32,.16),transparent 70%)}
+.brand-logo img{mix-blend-mode:normal;max-width:100%}.brand-fallback{font-size:22px;letter-spacing:.12em;font-weight:950;color:#fff}.brand-logo.has-fallback img{display:none}
+@media(max-width:850px){.hero{grid-template-columns:1fr;min-height:unset;padding-top:125px;gap:20px}.hero-copy{max-width:680px}.hero-art{height:480px;min-height:0}.products{padding-left:5vw;padding-right:5vw}}
+@media(max-width:560px){.hero{padding:115px 22px 70px}.hero h1{font-size:clamp(48px,13vw,76px)}.hero-art{height:370px}.shirt-card{width:min(280px,80vw);height:335px}.shirt-shape{width:185px;height:240px}.collection-intro{padding:25px 22px 50px}.products{padding:80px 22px}.floating-wa{width:58px;height:58px}}
+@media(prefers-reduced-motion:reduce){.shirt-card{transition:none!important}}
+
+/* EDWSAN 2.1: portada alineada y sin desbordamientos */
+.hero {
+  box-sizing:border-box;
+  display:grid;
+  grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  grid-template-rows:1fr auto;
+  align-items:center;
+  column-gap:clamp(24px,4vw,72px);
+  min-height:clamp(660px,calc(100svh - 90px),850px);
+  padding:clamp(115px,12vh,150px) max(5vw,24px) 52px;
+}
+.hero-copy {grid-column:1;grid-row:1;max-width:700px;min-width:0;align-self:center}
+.hero-art {grid-column:2;grid-row:1;width:100%;height:clamp(390px,42vw,560px);min-height:0;align-self:center;justify-self:center}
+.hero h1 {font-size:clamp(55px,6.2vw,108px);line-height:.92;overflow-wrap:normal}
+.hero .scroll-cue {grid-column:1/-1;grid-row:2;position:relative;bottom:auto;left:auto;margin-top:20px;align-self:end}
+.hero-art .shirt-card {max-width:85%;max-height:90%}
+.hero .hero-grid,.hero .hero-stars {pointer-events:none}
+.product-image img {display:block;width:100%;height:100%;object-fit:cover}
+@media (max-width:900px) {
+  .hero {grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;min-height:auto;gap:26px;padding:125px 6vw 45px}
+  .hero-copy {grid-column:1;grid-row:1}
+  .hero-art {grid-column:1;grid-row:2;height:clamp(340px,65vw,490px);max-width:600px}
+  .hero .scroll-cue {grid-column:1;grid-row:3}
+  .hero h1 {font-size:clamp(52px,10vw,92px)}
+}
+@media (max-width:560px) {
+  .hero {padding:115px 22px 42px;gap:16px}
+  .hero h1 {font-size:clamp(46px,12.4vw,70px)}
+  .hero-art {height:370px}
+  .hero-actions {gap:9px}
+}
+@media (prefers-reduced-motion:reduce) {
+  .hero-art .shirt-card {transition:none!important}
+}

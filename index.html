@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EDWSAN — viste tu identidad. Streetwear independiente, diseños originales y personalidad propia.">
+  <meta name="theme-color" content="#101010">
+  <title>EDWSAN — Viste tu identidad</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="edwsan-v2.css">
+
+  <link rel="stylesheet" href="edwsan-3d.css">
+  <link rel="stylesheet" href="edwsan-viewer.css">
+  <link rel="stylesheet" href="edwsan-cart.css">
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header class="site-header">
+    <a class="brand brand-logo" href="#inicio" aria-label="EDWSAN inicio">
+      <img src="images/edwsan-logo.png" alt="Logo oficial de EDWSAN">
+    </a>
+
+    <nav id="nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#productos">Productos</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="header-tools"><button class="music-toggle" id="musicToggle" type="button" aria-label="Activar música" aria-pressed="false"><span class="music-icon">♫</span><span class="music-label">ACTIVAR SONIDO</span></button><button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button></div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grid"></div>
+      <div class="hero-stars" aria-hidden="true"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow">INDEPENDENT STREETWEAR · EST. 2026</p>
+        <h1>VISTE TU<br><span>IDENTIDAD.</span></h1>
+        <p class="hero-text">
+          Diseños con carácter, estética urbana y detalles que hablan por ti.
+          <strong>No sigas el estilo. Crea el tuyo.</strong>
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#productos">VER COLECCIÓN <span>↗</span></a>
+          <a class="btn btn-ghost" href="#nosotros">CONÓCENOS</a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="shirt-card">
+          <div class="shirt-glow"></div>
+          <div class="shirt-shape">
+            <span>EDWSAN</span>
+          </div>
+          <div class="shirt-label">DROP / 01</div>
+        </div>
+        <div class="floating-tag tag-one">ORIGINAL</div>
+        <div class="floating-tag tag-two">MADE FOR YOU</div>
+      </div>
+
+      <div class="scroll-cue">SCROLL <span>↓</span></div>
+    </section>
+
+    <section class="collection-intro" aria-label="Colecciones EDWSAN"><a href="#bros" class="collection-tile"><span>01 / DUO DROP</span><strong>BROS<br>COLLECTION</strong><i>DISEÑOS QUE CONECTAN ↗</i></a><a href="#individual" class="collection-tile"><span>02 / SOLO DROP</span><strong>INDIVIDUAL<br>COLLECTION</strong><i>IDENTIDAD PROPIA ↗</i></a></section>
+
+    <div class="ticker">
+      <div>EDWSAN — ORIGINAL DESIGNS — STREET ESSENCE — EDWSAN — ORIGINAL DESIGNS — STREET ESSENCE —</div>
+    </div>
+
+    <section class="section about" id="nosotros">
+      <div class="section-label">01 / NOSOTROS</div>
+      <div class="about-content">
+        <div class="reveal">
+          <p class="eyebrow purple">NUESTRA ESENCIA</p>
+          <h2>No hacemos ropa.<br><span>Hacemos actitud.</span></h2>
+        </div>
+        <div class="about-text reveal">
+          <p>
+            EDWSAN nace de una idea sencilla: una camiseta puede decir mucho sin
+            necesidad de gritar. Creamos estampados con una mezcla de estética
+            urbana, detalles premium y personalidad propia.
+          </p>
+          <p>
+            Somos una marca que está empezando desde cero, creciendo diseño a
+            diseño y escuchando a quienes la llevan. <strong>Tu estilo también
+            forma parte de EDWSAN.</strong>
+          </p>
+          <div class="about-stats">
+            <div><strong>01</strong><span>Diseños originales</span></div>
+            <div><strong>02</strong><span>Hecho con intención</span></div>
+            <div><strong>03</strong><span>Tu estilo, tu forma</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products" id="productos">
+      <div class="section-heading reveal">
+        <div>
+          <div class="section-label">02 / COLECCIÓN</div>
+          <h2>ELIGE TU <span>DROP.</span></h2>
+        </div>
+        <p>Descubre los diseños de nuestra colección.</p>
+      </div>
+
+      <div class="collection-heading" id="bros"><span>01 — PARA DOS</span><h3>BROS <em>COLLECTION</em></h3><p>Dos estilos, una misma conexión.</p></div>
+      <div class="products-grid">
+        <article class="product-card reveal" data-collection="bros">
+          <div class="product-image"><img src="images/camiseta-01.png" alt="Camiseta EDWSAN 01"></div>
+          <div class="product-info">
+            <div><span class="product-code">EDW-001</span><h3>VOID SIGNATURE</h3></div>
+            <strong>$40.000 COP</strong>
+          </div>
+          <a class="product-wa" data-product="VOID SIGNATURE" href="#">Pedir por WhatsApp ↗</a>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-image"><img src="images/camiseta-02.svg" alt="Camiseta EDWSAN 02"></div>
+          <div class="product-info">
+            <div><span class="product-code">EDW-002</span><h3>NIGHT RUNNER</h3></div>
+            <strong>$50.000 COP</strong>
+          </div>
+          <a class="product-wa" data-product="NIGHT RUNNER" href="#">Pedir por WhatsApp ↗</a>
+        </article>
+
+      </div>
+      <div class="collection-heading individual-heading" id="individual"><span>02 — PARA TI</span><h3>INDIVIDUAL <em>COLLECTION</em></h3><p>Una pieza. Tu propia identidad.</p></div>
+      <div class="products-grid">
+        <article class="product-card reveal">
+          <div class="product-image"><img src="images/camiseta-03.svg" alt="Camiseta EDWSAN 03"></div>
+          <div class="product-info">
+            <div><span class="product-code">EDW-003</span><h3>CHROME SOUL</h3></div>
+            <strong>$60.000 COP</strong>
+          </div>
+          <a class="product-wa" data-product="CHROME SOUL" href="#">Pedir por WhatsApp ↗</a>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-image"><img src="images/camiseta-04.svg" alt="Camiseta EDWSAN 04"></div>
+          <div class="product-info">
+            <div><span class="product-code">EDW-004</span><h3>AFTER DARK</h3></div>
+            <strong>$65.000 COP</strong>
+          </div>
+          <a class="product-wa" data-product="AFTER DARK" href="#">Pedir por WhatsApp ↗</a>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-image"><img src="images/camiseta-05.svg" alt="Camiseta EDWSAN 05"></div>
+          <div class="product-info">
+            <div><span class="product-code">EDW-005</span><h3>EDITION X</h3></div>
+            <strong>$70.000 COP</strong>
+          </div>
+          <a class="product-wa" data-product="EDITION X" href="#">Pedir por WhatsApp ↗</a>
+        </article>
+
+        <article class="product-card reveal">
+          <div class="product-image"><img src="images/camiseta-06.svg" alt="Camiseta EDWSAN 06"></div>
+          <div class="product-info">
+            <div><span class="product-code">EDW-006</span><h3>BLACK LABEL</h3></div>
+            <strong>$80.000 COP</strong>
+          </div>
+          <a class="product-wa" data-product="BLACK LABEL" href="#">Pedir por WhatsApp ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="manifesto">
+      <div class="manifesto-inner reveal">
+        <span>EDWSAN</span>
+        <h2>NO SIGAS<br>EL ESTILO.<br><em>CREA EL TUYO.</em></h2>
+      </div>
+    </section>
+
+    <section class="section reviews" id="resenas">
+      <div class="section-heading reveal">
+        <div>
+          <div class="section-label">03 / COMUNIDAD</div>
+          <h2>LO QUE DICE <span>LA GENTE.</span></h2>
+        </div>
+        <p>Las reseñas que se escriban aquí quedan guardadas en este navegador.</p>
+      </div>
+
+      <div class="review-layout">
+        <div id="reviewList" class="review-list reveal"></div>
+
+        <form id="reviewForm" class="review-form reveal">
+          <p class="eyebrow purple">DEJA TU RESEÑA</p>
+          <h3>¿Qué te pareció tu EDWSAN?</h3>
+
+          <label>Tu nombre
+            <input id="reviewName" required maxlength="40" placeholder="Ej. Juan">
+          </label>
+
+          <label>Calificación
+            <select id="reviewRating" required>
+              <option value="5">★★★★★ — 5/5</option>
+              <option value="4">★★★★☆ — 4/5</option>
+              <option value="3">★★★☆☆ — 3/5</option>
+              <option value="2">★★☆☆☆ — 2/5</option>
+              <option value="1">★☆☆☆☆ — 1/5</option>
+            </select>
+          </label>
+
+          <label>Tu comentario
+            <textarea id="reviewText" required maxlength="280" rows="5" placeholder="Cuéntanos qué te pareció..."></textarea>
+          </label>
+
+          <button class="btn btn-primary" type="submit">PUBLICAR RESEÑA ↗</button>
+          <small>Nota: para que las reseñas sean públicas para todos los visitantes, después podemos conectar un servicio como Supabase o Firebase.</small>
+        </form>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="contact-box reveal">
+        <div>
+          <div class="section-label">04 / CONTACTO</div>
+          <h2>HABLEMOS<br><span>DE TU PRÓXIMA CAMISETA.</span></h2>
+        </div>
+        <div class="contact-info">
+          <p>¿Quieres un diseño personalizado, conocer disponibilidad o hacer un pedido?</p>
+          <a class="btn btn-primary whatsapp-main" href="#" target="_blank" rel="noopener">WHATSAPP PRINCIPAL ↗</a>
+          <div class="contact-links contact-details">
+            <a href="https://wa.me/573128978278" target="_blank" rel="noopener">WhatsApp: +57 312 897 8278</a>
+            <a href="mailto:edwtiagorizoochoa@gmail.com">edwtiagorizoochoa@gmail.com</a>
+            <a href="#productos">Ver productos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-wa" href="#" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">WA</a>
+
+  <footer>
+    <a class="brand brand-logo footer-brand" href="#inicio" aria-label="EDWSAN inicio">
+      <img src="images/edwsan-logo.png" alt="Logo oficial de EDWSAN">
+    </a>
+    <p>© 2026 EDWSAN. Todos los derechos reservados.</p>
+    <a href="#inicio">VOLVER ARRIBA ↑</a>
+  </footer>
+
+  <audio id="backgroundMusic" preload="none" loop playsinline><source src="audio/edwsan-house.mp3" type="audio/mpeg"></audio>
+  <script src="script.js"></script>
+  <script src="edwsan-v2.js" defer></script>
+
+  <script src="edwsan-3d.js" defer></script>
+  <script src="edwsan-viewer.js" defer></script>
+  <script src="edwsan-cart.js" defer></script>
+</body>
+</html>

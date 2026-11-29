@@ -1,0 +1,15 @@
+/* EDWSAN 3.0 — profundidad interactiva sin alterar la identidad roja */
+.hero-art { perspective: 1100px; transform-style:preserve-3d; }
+.hero-art .shirt-card { transform-style:preserve-3d; transform-origin:center center; transition:transform .42s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease; will-change:transform; }
+.hero-art .shirt-shape { transform:translateZ(65px); filter:drop-shadow(0 24px 22px rgba(0,0,0,.65)); }
+.hero-art .shirt-label,.hero-art .floating-tag { transform:translateZ(85px); }
+.hero-art .shirt-card.is-tilting { box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 48px rgba(227,24,32,.22); }
+.product-card { position:relative; transform-style:preserve-3d; transform-origin:center; transition:transform .42s cubic-bezier(.2,.7,.2,1),box-shadow .3s ease,border-color .3s ease; will-change:transform; }
+.product-card .product-image { transform:translateZ(20px); backface-visibility:hidden; }
+.product-card .product-info { position:relative; transform:translateZ(30px); }
+.product-card.is-tilting { box-shadow:0 25px 55px rgba(64,10,14,.22),0 0 0 1px rgba(227,24,32,.28); }
+.product-card.is-tilting .product-image img { filter:saturate(1.08) contrast(1.04); }
+.product-card::after { pointer-events:none; }
+.mouse-glow { position:fixed;pointer-events:none;z-index:5;width:360px;height:360px;border-radius:50%;opacity:.65;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(227,24,32,.13),transparent 68%); }
+@media (hover:none),(pointer:coarse) { .product-card,.hero-art .shirt-card {will-change:auto;transform:none!important;} .mouse-glow{display:none;} }
+@media (prefers-reduced-motion:reduce) { .product-card,.hero-art .shirt-card {transform:none!important;transition:none!important;will-change:auto;} .mouse-glow{display:none;} }
